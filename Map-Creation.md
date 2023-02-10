@@ -1,4 +1,4 @@
-# Map Creation
+# Introduction
 
 This is the most researched and well-known part of modding.
 
