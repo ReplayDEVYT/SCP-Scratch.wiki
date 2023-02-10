@@ -10,3 +10,14 @@ https://github.com/ReplayDEVYT/SCP-Scratch/issues/2
 Most likely the second SCP you'll meet. There's only one instance located in the storage area of the facility. They mimic voices, and eat anyone who makes sound. Huge red lizards.
 ## SCP-106
 Comes out in 914. Takes you to his pocket dimension. You will probably die.
+## SCP-049
+Slowly walks towards you after you unlock heavy containment. Insta-kills.
+
+# Keycards
+Keycards are used to unlock doors with green screens for their buttons. The darker the color on the top, the higher the level. Level 5 can unlock any door.
+
+# Heavy Containment
+## How to unlock HCZ
+Go to the control room, open it with a Level 3 keycard. Flip the switch.
+## Entering HCZ
+https://github.com/ReplayDEVYT/SCP-Scratch/issues/2
