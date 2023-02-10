@@ -1,1 +1,1 @@
-Get started by clicking on one of the things you would like to learn
+Learn about modding and gameplay.
