@@ -1,1 +1,1 @@
-This is the end of this guide.
+This is the end.
